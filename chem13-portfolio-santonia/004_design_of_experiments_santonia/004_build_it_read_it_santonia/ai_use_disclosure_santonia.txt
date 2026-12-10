@@ -1,0 +1,13 @@
+AI USE DISCLOSURE
+
+AI TOOL USED: ChatGPT (OpenAI)
+
+SOFTWARE USED: DOE Workbench v1.1 and Canva
+
+HOW IT WAS USED
+
+ChatGPT was used as a guide in understanding statistical concepts, checking calculations, identifying inconsistencies, drafting and rephrasing explanations and conclusions, and improving the clarity and organization of the portfolio.
+
+DOE Workbench was used to perform the factorial design analyses and generate statistical results and graphs. Canva was used to construct and format the portfolio.
+
+I remain fully responsible for the correctness of every claim, calculation, interpretation, and conclusion in this submission, as required by the CHEM 13 syllabus.
